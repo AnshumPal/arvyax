@@ -1,0 +1,57 @@
+data:
+  raw_path: data/raw/Sample_arvyax_reflective_dataset.xlsx - Dataset_120.csv
+  test_path: data/raw/arvyax_test_inputs_120.xlsx - Sheet1.csv
+  processed_path: data/processed/features.csv
+
+features:
+  text_max_features: 1000
+  text_ngram_range: [1, 2]
+
+  text_cols:
+    - journal_text
+
+  metadata_cols:
+    - ambience_type
+    - duration_min
+    - sleep_hours
+    - energy_level
+    - stress_level
+    - time_of_day
+    - previous_day_mood
+    - face_emotion_hint
+    - reflection_quality
+
+  ignore_cols:
+    - id
+
+  target_cols:
+    - emotional_state
+    - intensity
+
+model:
+  emotion:
+    type: xgboost
+    n_estimators: 200
+    max_depth: 6
+    learning_rate: 0.1
+    eval_metric: mlogloss
+  intensity:
+    type: xgboost
+    n_estimators: 100
+    max_depth: 4
+    learning_rate: 0.1
+
+thresholds:
+  uncertain_flag: 0.5
+  contradiction_score: 0.35
+  short_text_length: 10
+  face_hint_weight: 0.3
+
+decision:
+  high_stress_cutoff: 7
+  low_sleep_cutoff: 5
+  low_energy_cutoff: 3
+
+output:
+  predictions_path: predictions.csv
+  models_dir: models/

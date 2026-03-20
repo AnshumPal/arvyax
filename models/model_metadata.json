@@ -1,0 +1,40 @@
+{
+  "emotion_model": {
+    "type": "XGBClassifier",
+    "trained_on": "2026-03-20",
+    "f1_score": 0.6471,
+    "accuracy": 0.65,
+    "classes": [
+      "calm",
+      "focused",
+      "mixed",
+      "neutral",
+      "overwhelmed",
+      "restless"
+    ],
+    "features_used": [
+      "tfidf",
+      "sleep_hours",
+      "stress_level",
+      "energy_level",
+      "time_of_day",
+      "ambience_type",
+      "previous_day_mood",
+      "duration_min",
+      "reflection_quality",
+      "face_emotion_hint",
+      "text_length",
+      "is_short_text"
+    ],
+    "note": "TF-IDF fit on train only \u2014 no data leakage"
+  },
+  "intensity_model": {
+    "type": "XGBRegressor",
+    "trained_on": "2026-03-20",
+    "rmse": 1.4112,
+    "mae": 1.5458,
+    "note": "Classification approach \u2014 5 classes (1-5)",
+    "accuracy": 0.2083,
+    "f1": 0.2019
+  }
+}

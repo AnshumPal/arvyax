@@ -1,0 +1,31 @@
+# data — never commit to git
+data/raw/
+data/processed/
+
+# trained models (large binary files)
+models/*.pkl
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.egg-info/
+dist/
+build/
+
+# notebooks
+.ipynb_checkpoints/
+
+# virtual env
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

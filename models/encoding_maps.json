@@ -1,0 +1,53 @@
+{
+  "emotion_map": {
+    "calm": 0,
+    "focused": 1,
+    "mixed": 2,
+    "neutral": 3,
+    "overwhelmed": 4,
+    "restless": 5
+  },
+  "emotion_map_inv": {
+    "0": "calm",
+    "1": "focused",
+    "2": "mixed",
+    "3": "neutral",
+    "4": "overwhelmed",
+    "5": "restless"
+  },
+  "reflection_map": {
+    "vague": 0,
+    "conflicted": 1,
+    "clear": 2
+  },
+  "time_map": {
+    "early_morning": 0,
+    "morning": 1,
+    "afternoon": 2,
+    "evening": 3,
+    "night": 4
+  },
+  "ambience_map": {
+    "cafe": 0,
+    "forest": 1,
+    "mountain": 2,
+    "ocean": 3,
+    "rain": 4
+  },
+  "mood_map": {
+    "calm": 0,
+    "focused": 1,
+    "mixed": 2,
+    "neutral": 3,
+    "overwhelmed": 4,
+    "restless": 5
+  },
+  "face_map": {
+    "none": 0,
+    "calm_face": 1,
+    "happy_face": 2,
+    "neutral_face": 3,
+    "tense_face": 4,
+    "tired_face": 5
+  }
+}
